@@ -1,0 +1,27 @@
+{
+  "lang": "de", "locale": "de_DE", "sciezka": "/de/",
+  "tytul": "Klimaanlagen in Częstochowa: Montage und Service | Klimaczest",
+  "opis": "Montage, Wartung und Reparatur von Klimaanlagen in Częstochowa und Umgebung. Termin vereinbaren: +48 790 556 060.",
+  "przejdz": "Zum Inhalt",
+  "menu": { "uslugi": "Leistungen", "realizacje": "Referenzen", "kontakt": "Kontakt" },
+  "h1": "Klimaanlagen in\u00a0Częstochowa",
+  "lead": "Montage, Wartung und Reparatur. Wir helfen bei der Auswahl für Wohnung, Haus oder Büro, montieren das Gerät und warten es.",
+  "zadzwon": "Anrufen", "napisz": "Nachricht senden", "hero2": "Anliegen beschreiben",
+  "uslugiH": "Unsere Leistungen",
+  "uslugi": [
+    ["Montage", "Wand- und Deckenkassettengeräte, für einen oder mehrere Räume."],
+    ["Wartung", "Kontrolle, Reinigung und Dichtheitsprüfung, am besten vor dem Sommer."],
+    ["Reparatur", "Kühlt nicht, tropft oder ist laut? Beschreiben Sie das Problem und nennen Sie das Modell."],
+    ["Sanitär", "Wir übernehmen auch Sanitärarbeiten. Rufen Sie uns an."]
+  ],
+  "realizacjeH": "Referenzen", "realizacjeP": "Fotos von unseren Montagen.", "wszystkie": "Alle Fotos ansehen",
+  "fb": "Unsere Facebook-Seite", "fbWpisy": "Neueste Beiträge hier anzeigen",
+  "certyfikaty": "Wir haben aktuelle KAISAI- und F-Gas-Zertifikate.",
+  "kontaktH": "Kontakt", "kontaktP": "Am schnellsten geht es telefonisch. Sie können auch eine Nachricht senden.",
+  "godzinyH": "Öffnungszeiten", "pnPt": "Montag–Freitag", "sob": "Samstag", "nd": "Sonntag", "zamkniete": "geschlossen",
+  "obszarH": "Einsatzgebiet", "obszar": "Częstochowa und Umgebung. Anderswo in Polen nach Absprache.", "profileH": "Sie finden uns auch hier",
+  "form": { "imie": "Name", "telefon": "Telefon", "email": "E-Mail (optional)", "wiadomosc": "Wie können wir helfen?", "wyslij": "Nachricht senden",
+    "info": "Wir verwenden Ihre Daten nur für die Antwort.", "polityka": "Datenschutz (auf Polnisch)",
+    "temat": "Anfrage über die Website", "wysylam": "Wird gesendet…", "ok": "Nachricht gesendet. Wir melden uns während der Öffnungszeiten.",
+    "blad": "Senden fehlgeschlagen. Bitte rufen Sie an: +48 790 556 060.", "poczta": "Ihr E-Mail-Programm zeigt jetzt eine fertige Nachricht. Bitte von dort senden. Falls nichts passiert ist: +48 790 556 060." }
+}

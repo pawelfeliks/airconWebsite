@@ -1,235 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Photo Gallery</title>
-    <link rel="stylesheet" href="assets/css/main.css">
-    <style>
-        /* Body and General Styling */
-        body {
-            font-family: 'Arial', sans-serif;
-            background-color: #f5f5f5;
-            color: #333;
-            margin: 0;
-            padding: 0;
-        }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Realizacje: montaż klimatyzacji w Częstochowie | Klimaczest</title>
+<meta name="description" content="Zdjęcia z montaży klimatyzacji: mieszkania, biura i większe budynki. Zobacz, jak prowadzimy przewody i ustawiamy jednostki.">
+<link rel="canonical" href="https://klimaczest.com/gallery.html">
 
-        /* Header Styling */
-        header {
-            background-color: #333;
-            color: white;
-            padding: 20px 0;
-            text-align: center;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 2.5rem;
-        }
-
-        /* Gallery Section */
-        section {
-            padding: 40px;
-        }
-
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 15px;
-        }
-
-        .gallery-item {
-            position: relative;
-            overflow: hidden;
-        }
-
-        /* Image Styling */
-        .gallery-item img {
-            width: 100%;
-            height: auto;
-            transition: transform 0.3s ease;
-            border-radius: 10px;
-            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
-        }
-
-        /* Hover Effect */
-        .gallery-item:hover img {
-            transform: scale(1.05);
-        }
-
-        /* Modal Styling */
-        .modal {
-            display: none;
-            position: fixed;
-            z-index: 10;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0, 0, 0, 0.9);
-            justify-content: center;
-            align-items: center;
-        }
-
-        .modal-content {
-            position: relative;
-            max-width: 90%;
-            max-height: 90%;
-        }
-
-        /* Ensure full-screen images fit within the current screen resolution */
-        .modal-content img {
-            max-width: 100vw; /* Maximum width of the viewport */
-            max-height: 100vh; /* Maximum height of the viewport */
-            width: auto; /* Maintain aspect ratio */
-            height: auto; /* Maintain aspect ratio */
-            object-fit: contain; /* Ensures image fits within bounds without stretching */
-        }
-
-        /* Close button */
-        .close {
-            position: absolute;
-            top: 10px;
-            right: 20px;
-            color: white;
-            font-size: 40px;
-            cursor: pointer;
-        }
-
-        /* Next and Previous buttons */
-        .prev, .next {
-            cursor: pointer;
-            position: absolute;
-            top: 50%;
-            color: white;
-            font-size: 30px;
-            padding: 16px;
-            background-color: rgba(0, 0, 0, 0.5);
-            border: none;
-            transform: translateY(-50%);
-            user-select: none;
-            transition: background-color 0.3s ease;
-        }
-
-        .prev {
-            left: 10px;
-        }
-
-        .next {
-            right: 10px;
-        }
-
-        .prev:hover, .next:hover {
-            background-color: rgba(0, 0, 0, 0.8);
-        }
-
-        /* Footer Styling */
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #333;
-            color: white;
-        }
-    </style>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Klimaczest">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Realizacje: montaż klimatyzacji w Częstochowie | Klimaczest">
+<meta property="og:description" content="Zdjęcia z montaży klimatyzacji: mieszkania, biura i większe budynki. Zobacz, jak prowadzimy przewody i ustawiamy jednostki.">
+<meta property="og:url" content="https://klimaczest.com/gallery.html">
+<meta property="og:image" content="https://klimaczest.com/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#173a78">
+<link rel="icon" href="/images/ikona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/ikona-180.png">
+<link rel="preload" href="/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/styl.css">
+<script src="/js/strona.js" defer></script>
 </head>
 <body>
-    <!-- Header -->
-    <header>
-        <h1>Photo Gallery</h1>
-    </header>
-
-    <!-- Gallery Section -->
-    <section id="gallery">
-        <div class="container">
-            <div id="gallery-grid" class="gallery-grid"></div> <!-- Gallery container -->
-        </div>
-    </section>
-
-    <!-- Modal for displaying the large images -->
-    <div id="imageModal" class="modal">
-        <span class="close">&times;</span>
-        <div class="modal-content">
-            <button class="prev">&#10094; </button>
-            <img id="modal-img" src="" alt="Gallery Image">
-            <button class="next"> &#10095;</button>
-        </div>
-    </div>
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2024 Photo Gallery. All Rights Reserved.</p>
-    </footer>
-
-    <script>
-        // JavaScript to manage the gallery and modal
-        const imageFolder = 'images/';
-        const imageFiles = [
-            '1pic02.jpg', '1pic03.jpg', '1pic04.jpg', '1pic08.jpg', 'pic02.jpg', 'pic03.jpg', 'pic04.jpg',
-            'pic05.jpg', 'pic06.jpg', 'pic07.jpg', 'pic09.jpg', 'pic10.jpg', 'pic11.jpg', 'pic12.jpg', 
-            'pic13.jpg', 'pic14.jpg', 'pic15.jpg', 'pic16.jpg', 'pic17.jpg', 'pic18.jpg', 'pic19.jpg',
-            'pic20.jpg', 'pic21.jpg', 'pic22.jpg', 'pic23.jpg', 'pic24.jpg', 'pic25.jpg', 'pic26.jpg',
-            'pic27.jpg', 'pic28.jpg', 'pic29.jpg', 'pic30.jpg'
-        ];
-
-        let currentIndex = 0;
-        const galleryGrid = document.getElementById('gallery-grid');
-        const modal = document.getElementById('imageModal');
-        const modalImg = document.getElementById('modal-img');
-        const closeModal = document.getElementsByClassName('close')[0];
-        const nextButton = document.getElementsByClassName('next')[0];
-        const prevButton = document.getElementsByClassName('prev')[0];
-
-        // Populate the gallery
-        imageFiles.forEach((file, index) => {
-            const imagePath = imageFolder + file;
-            const anchor = document.createElement('div');
-            anchor.className = 'gallery-item';
-
-            const img = document.createElement('img');
-            img.src = imagePath;
-            img.alt = `Gallery Image ${index + 1}`;
-            img.dataset.index = index;
-
-            // On clicking an image, show modal
-            img.onclick = function() {
-                currentIndex = index;
-                showModal(imagePath);
-            };
-
-            anchor.appendChild(img);
-            galleryGrid.appendChild(anchor);
-        });
-
-        // Function to show the modal with the current image
-        function showModal(imageSrc) {
-            modal.style.display = "flex";
-            modalImg.src = imageSrc;
-        }
-
-        // Close modal when clicking on the close button
-        closeModal.onclick = function() {
-            modal.style.display = "none";
-        }
-
-        // Previous image button
-        prevButton.onclick = function() {
-            currentIndex = (currentIndex === 0) ? imageFiles.length - 1 : currentIndex - 1;
-            modalImg.src = imageFolder + imageFiles[currentIndex];
-        }
-
-        // Next image button
-        nextButton.onclick = function() {
-            currentIndex = (currentIndex === imageFiles.length - 1) ? 0 : currentIndex + 1;
-            modalImg.src = imageFolder + imageFiles[currentIndex];
-        }
-
-        // Close modal when clicking outside the image
-        window.onclick = function(event) {
-            if (event.target === modal) {
-                modal.style.display = "none";
-            }
-        }
-    </script>
+<a class="przeskocz" href="#tresc">Przejdź do treści</a>
+<header class="pasek">
+<div class="srodek">
+<a class="logo" href="/"><img src="/images/ikona.svg" width="34" height="34" alt="">Klimaczest</a>
+<nav class="menu" aria-label="Menu"><a href="/#uslugi">Usługi</a><a href="/#realizacje">Realizacje</a><a href="/#pytania">Pytania</a><a href="/#kontakt">Kontakt</a></nav>
+<div class="jezyki"><a href="/" lang="pl" hreflang="pl" aria-current="true">PL</a><a href="/en/" lang="en" hreflang="en">EN</a><a href="/de/" lang="de" hreflang="de">DE</a></div>
+<a class="tel" href="tel:+48790556060">790 556 060</a>
+</div>
+</header>
+<main id="tresc" class="podstrona srodek">
+<h1>Realizacje</h1><p>Zdjęcia z naszych montaży. Kliknij, żeby powiększyć.</p>
+<div class="galeria"><a href="/images/foto/06-1600.webp"><img src="/images/foto/06-960.webp" srcset="/images/foto/06-480.webp 480w, /images/foto/06-960.webp 960w, /images/foto/06-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Uruchamianie jednostki zewnętrznej KAISAI: pompa próżniowa i miernik podłączone do agregatu" decoding="async" loading="lazy"></a>
+<a href="/images/foto/26-1600.webp"><img src="/images/foto/26-960.webp" srcset="/images/foto/26-480.webp 480w, /images/foto/26-960.webp 960w, /images/foto/26-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Klimatyzator ścienny KAISAI na ścianie z białej cegły, przewody w maskownicy" decoding="async" loading="lazy"></a>
+<a href="/images/foto/27-1600.webp"><img src="/images/foto/27-960.webp" srcset="/images/foto/27-480.webp 480w, /images/foto/27-960.webp 960w, /images/foto/27-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Trzy jednostki zewnętrzne klimatyzacji na ścianie szczytowej kamienicy" decoding="async" loading="lazy"></a>
+<a href="/images/foto/29-1600.webp"><img src="/images/foto/29-960.webp" srcset="/images/foto/29-480.webp 480w, /images/foto/29-960.webp 960w, /images/foto/29-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Montaż klimatyzatora kasetonowego w suficie podwieszanym" decoding="async" loading="lazy"></a>
+<a href="/images/foto/11-1600.webp"><img src="/images/foto/11-960.webp" srcset="/images/foto/11-480.webp 480w, /images/foto/11-960.webp 960w, /images/foto/11-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Montaż klimatyzacji z rusztowania na elewacji budynku" decoding="async" loading="lazy"></a>
+<a href="/images/foto/22-1600.webp"><img src="/images/foto/22-960.webp" srcset="/images/foto/22-480.webp 480w, /images/foto/22-960.webp 960w, /images/foto/22-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Podłączanie jednostki zewnętrznej KAISAI z użyciem pompy próżniowej" decoding="async" loading="lazy"></a>
+<a href="/images/foto/17-1600.webp"><img src="/images/foto/17-960.webp" srcset="/images/foto/17-480.webp 480w, /images/foto/17-960.webp 960w, /images/foto/17-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Jednostka zewnętrzna Hyundai ustawiona na balkonie" decoding="async" loading="lazy"></a>
+<a href="/images/foto/23-1600.webp"><img src="/images/foto/23-960.webp" srcset="/images/foto/23-480.webp 480w, /images/foto/23-960.webp 960w, /images/foto/23-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Klimatyzator ścienny nad szafką w pomieszczeniu biurowym" decoding="async" loading="lazy"></a>
+<a href="/images/foto/03-1600.webp"><img src="/images/foto/03-960.webp" srcset="/images/foto/03-480.webp 480w, /images/foto/03-960.webp 960w, /images/foto/03-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Klimatyzator kasetonowy w suficie podwieszanym" decoding="async" loading="lazy"></a>
+<a href="/images/foto/21-1600.webp"><img src="/images/foto/21-960.webp" srcset="/images/foto/21-480.webp 480w, /images/foto/21-960.webp 960w, /images/foto/21-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Jednostka zewnętrzna KAISAI zamontowana pod oknem" decoding="async" loading="lazy"></a>
+<a href="/images/foto/14-1600.webp"><img src="/images/foto/14-960.webp" srcset="/images/foto/14-480.webp 480w, /images/foto/14-960.webp 960w, /images/foto/14-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Klimatyzator ścienny KAISAI nad płytkami" decoding="async" loading="lazy"></a>
+<a href="/images/foto/15-1600.webp"><img src="/images/foto/15-960.webp" srcset="/images/foto/15-480.webp 480w, /images/foto/15-960.webp 960w, /images/foto/15-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Prace montażowe na zewnątrz budynku widziane przez okno" decoding="async" loading="lazy"></a>
+<a href="/images/foto/07-1600.webp"><img src="/images/foto/07-960.webp" srcset="/images/foto/07-480.webp 480w, /images/foto/07-960.webp 960w, /images/foto/07-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Trzy jednostki zewnętrzne obok siebie na elewacji" decoding="async" loading="lazy"></a>
+<a href="/images/foto/28-1600.webp"><img src="/images/foto/28-960.webp" srcset="/images/foto/28-480.webp 480w, /images/foto/28-960.webp 960w, /images/foto/28-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Klimatyzator kasetonowy w podświetlonym suficie" decoding="async" loading="lazy"></a>
+<a href="/images/foto/24-1600.webp"><img src="/images/foto/24-960.webp" srcset="/images/foto/24-480.webp 480w, /images/foto/24-960.webp 960w, /images/foto/24-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Klimatyzator ścienny KAISAI z przewodami w maskownicy" decoding="async" loading="lazy"></a>
+<a href="/images/foto/13-1600.webp"><img src="/images/foto/13-960.webp" srcset="/images/foto/13-480.webp 480w, /images/foto/13-960.webp 960w, /images/foto/13-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="444" alt="Jednostka zewnętrzna AUX pod zadaszeniem" decoding="async" loading="lazy"></a>
+<a href="/images/foto/09-1600.webp"><img src="/images/foto/09-960.webp" srcset="/images/foto/09-480.webp 480w, /images/foto/09-960.webp 960w, /images/foto/09-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Jednostka zewnętrzna na elewacji budynku użyteczności publicznej" decoding="async" loading="lazy"></a>
+<a href="/images/foto/16-1600.webp"><img src="/images/foto/16-960.webp" srcset="/images/foto/16-480.webp 480w, /images/foto/16-960.webp 960w, /images/foto/16-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Montaż na elewacji z podnośnika" decoding="async" loading="lazy"></a>
+<a href="/images/foto/02-1600.webp"><img src="/images/foto/02-960.webp" srcset="/images/foto/02-480.webp 480w, /images/foto/02-960.webp 960w, /images/foto/02-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Klimatyzator ścienny w pokoju z dekoracyjną cegłą" decoding="async" loading="lazy"></a>
+<a href="/images/foto/20-1600.webp"><img src="/images/foto/20-960.webp" srcset="/images/foto/20-480.webp 480w, /images/foto/20-960.webp 960w, /images/foto/20-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Klimatyzator ścienny KAISAI z poziomą maskownicą" decoding="async" loading="lazy"></a>
+<a href="/images/foto/04-1600.webp"><img src="/images/foto/04-960.webp" srcset="/images/foto/04-480.webp 480w, /images/foto/04-960.webp 960w, /images/foto/04-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Jednostka zewnętrzna KAISAI przy ścianie domu" decoding="async" loading="lazy"></a>
+<a href="/images/foto/05-1600.webp"><img src="/images/foto/05-960.webp" srcset="/images/foto/05-480.webp 480w, /images/foto/05-960.webp 960w, /images/foto/05-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Klimatyzator z otwartą obudową podczas serwisu" decoding="async" loading="lazy"></a>
+<a href="/images/foto/25-1600.webp"><img src="/images/foto/25-960.webp" srcset="/images/foto/25-480.webp 480w, /images/foto/25-960.webp 960w, /images/foto/25-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Klimatyzator ścienny KAISAI na jasnej ścianie" decoding="async" loading="lazy"></a>
+<a href="/images/foto/12-1600.webp"><img src="/images/foto/12-960.webp" srcset="/images/foto/12-480.webp 480w, /images/foto/12-960.webp 960w, /images/foto/12-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Klimatyzator ścienny pod drewnianym sufitem" decoding="async" loading="lazy"></a>
+<a href="/images/foto/18-1600.webp"><img src="/images/foto/18-960.webp" srcset="/images/foto/18-480.webp 480w, /images/foto/18-960.webp 960w, /images/foto/18-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="878" alt="Klimatyzator ścienny w szarym pokoju" decoding="async" loading="lazy"></a>
+<a href="/images/foto/19-1600.webp"><img src="/images/foto/19-960.webp" srcset="/images/foto/19-480.webp 480w, /images/foto/19-960.webp 960w, /images/foto/19-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Klimatyzator ścienny w rogu pomieszczenia" decoding="async" loading="lazy"></a>
+<a href="/images/foto/10-1600.webp"><img src="/images/foto/10-960.webp" srcset="/images/foto/10-480.webp 480w, /images/foto/10-960.webp 960w, /images/foto/10-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="1148" alt="Klimatyzator ścienny KAISAI w biurze" decoding="async" loading="lazy"></a>
+<a href="/images/foto/30-1600.webp"><img src="/images/foto/30-960.webp" srcset="/images/foto/30-480.webp 480w, /images/foto/30-960.webp 960w, /images/foto/30-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 50vw" width="960" height="720" alt="Klimatyzator ścienny KAISAI w trakcie montażu" decoding="async" loading="lazy"></a></div>
+<p class="po-galerii"><a class="guzik" href="/#kontakt">Umów się z nami</a></p>
+<dialog id="podglad" aria-label="Powiększone zdjęcie"><img alt=""><p></p><button type="button" data-krok="-1">Poprzednie</button><button type="button" data-krok="1">Następne</button><button type="button" data-zamknij>Zamknij</button></dialog>
+</main>
+<footer class="stopka"><div class="srodek">
+<p>© 2026 Firma Handlowa Tomasz Ciura, Częstochowa</p>
+<p><a href="/gallery.html">Galeria</a> <a href="/polityka-prywatnosci.html">Polityka prywatności</a> <a href="https://www.facebook.com/profile.php?id=61559639597617" rel="noopener">Facebook</a></p>
+</div></footer>
 </body>
 </html>

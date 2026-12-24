@@ -1,0 +1,42 @@
+{
+  "lang": "pl", "locale": "pl_PL", "sciezka": "/",
+  "tytul": "Klimatyzacja Częstochowa: montaż i serwis | Klimaczest",
+  "opis": "Montaż, serwis i naprawa klimatyzacji w Częstochowie i okolicy. Zobacz realizacje i umów termin: 790 556 060.",
+  "przejdz": "Przejdź do treści",
+  "menu": { "uslugi": "Usługi", "realizacje": "Realizacje", "pytania": "Pytania", "kontakt": "Kontakt" },
+  "h1": "Klimatyzacja w\u00a0Częstochowie",
+  "lead": "Montaż, serwis i naprawa. Dobierzemy urządzenie do mieszkania, domu albo biura, zamontujemy je i zadbamy o nie później.",
+  "zadzwon": "Zadzwoń", "napisz": "Napisz do nas", "hero2": "Opisz, czego potrzebujesz",
+  "uslugiH": "Co robimy",
+  "uslugi": [
+    ["Montaż", "Klimatyzatory ścienne i kasetonowe, od jednego pokoju po kilka pomieszczeń. Przewody prowadzimy w maskownicach albo w suficie podwieszanym."],
+    ["Serwis", "Przegląd, czyszczenie i sprawdzenie szczelności. Serwis co pół roku pozwala zachować gwarancję."],
+    ["Naprawa", "Klimatyzacja nie chłodzi, cieknie albo hałasuje? Opisz objawy i podaj model, będzie szybciej."],
+    ["Hydraulika", "Zajmujemy się też pracami hydraulicznymi. Zadzwoń i powiedz, co się dzieje."]
+  ],
+  "realizacjeH": "Nasze realizacje", "realizacjeP": "To zdjęcia z naszych montaży.", "wszystkie": "Zobacz wszystkie zdjęcia",
+  "krokiH": "Jak to wygląda",
+  "kroki": [
+    ["Dzwonisz albo piszesz", "Powiedz, jakie pomieszczenie chcesz chłodzić, na którym piętrze i gdzie może stanąć jednostka zewnętrzna. Zdjęcie bardzo pomaga."],
+    ["Dostajesz wycenę", "Dobieramy urządzenie i ustalamy, którędy pójdą przewody."],
+    ["Montujemy i uruchamiamy", "Sprawdzamy instalację i pokazujemy, jak korzystać z klimatyzacji."]
+  ],
+  "pytaniaH": "Częste pytania",
+  "pytania": [
+    ["Jaka jest gwarancja?", "Na montaż dajemy 2 lata gwarancji, z możliwością przedłużenia do 3 lat. Warunkiem jest serwis co pół roku. Jeśli zamawiasz u nas urządzenie razem z montażem, gwarancja obejmuje też urządzenie, od producenta i od instalatora."],
+    ["Czy przyjedziecie poza Częstochowę?", "Tak. Na co dzień pracujemy w Częstochowie i okolicach, ale możemy przyjechać w każde miejsce w Polsce. Zadzwoń, ustalimy szczegóły."],
+    ["Od czego zależy cena montażu?", "Głównie od mocy i liczby urządzeń, długości przewodów, sposobu ich ukrycia oraz tego, czy do montażu potrzebne jest rusztowanie lub podnośnik."],
+    ["Mieszkam w bloku. Czy potrzebuję zgody?", "Jeśli jednostka zewnętrzna ma wisieć na elewacji, zwykle potrzebna jest zgoda wspólnoty lub spółdzielni. Zapytaj administrację przed ustaleniem terminu montażu."],
+    ["Kiedy najlepiej umówić montaż?", "Jesienią, zimą albo wczesną wiosną. Latem chętnych jest najwięcej i na termin czeka się dłużej."],
+    ["Czy klimatyzacją można ogrzewać?", "Tak, jeśli urządzenie ma funkcję grzania. Powiedz nam o tym na początku, bo wpływa to na wybór modelu."]
+  ],
+  "fb": "Nasz Facebook", "fbWpisy": "Pokaż ostatnie wpisy tutaj",
+  "certyfikaty": "Mamy aktualne certyfikaty KAISAI i F-gaz.",
+  "kontaktH": "Umów się z nami", "kontaktP": "Najszybciej załatwisz sprawę przez telefon. Możesz też wysłać wiadomość.",
+  "godzinyH": "Godziny", "pnPt": "Poniedziałek–piątek", "sob": "Sobota", "nd": "Niedziela", "zamkniete": "nieczynne",
+  "obszarH": "Gdzie działamy", "obszar": "Częstochowa i okolice. Dalej w Polsce po uzgodnieniu.", "profileH": "Znajdziesz nas też tu",
+  "form": { "imie": "Imię", "telefon": "Telefon", "email": "E-mail (nieobowiązkowo)", "wiadomosc": "W czym pomóc?", "wyslij": "Wyślij wiadomość",
+    "info": "Dane wykorzystamy tylko do odpowiedzi.", "polityka": "Polityka prywatności",
+    "temat": "Zapytanie ze strony", "wysylam": "Wysyłam…", "ok": "Wiadomość wysłana. Odezwiemy się w godzinach pracy.",
+    "blad": "Nie udało się wysłać wiadomości. Zadzwoń: 790 556 060.", "poczta": "Otworzyliśmy Twój program pocztowy z gotową wiadomością. Wyślij ją stamtąd. Jeśli nic się nie otworzyło, zadzwoń: 790 556 060." }
+}

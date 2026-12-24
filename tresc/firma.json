@@ -1,0 +1,16 @@
+{
+  "domena": "https://klimaczest.com",
+  "marka": "Klimaczest",
+  "nazwa": "Firma Handlowa Tomasz Ciura",
+  "wlasciciel": "Tomasz Ciura",
+  "miasto": "Częstochowa",
+  "telefon": "+48790556060",
+  "telefonNapis": "790 556 060",
+  "email": "kontakt@klimaczest.com",
+  "godziny": { "pnPt": ["08:00", "18:00"], "sob": ["09:00", "14:00"] },
+  "facebook": "https://www.facebook.com/profile.php?id=61559639597617",
+  "google": "https://g.co/kgs/LKMCTsW",
+  "olx": "https://www.olx.pl/d/oferta/klimatyzacja-montaz-CID628-ID11iN4d.html",
+  "fixly": "https://fixly.pl/profil/fh-tomasz-ciura-rsfvzets_",
+  "kluczFormularza": ""
+}
