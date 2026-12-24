@@ -51,10 +51,10 @@ ${jezyki ? J.map(j => `<link rel="alternate" hreflang="${j.lang}" href="${F.dome
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#173a78">
+<meta name="theme-color" content="#a1ceda">
 <link rel="icon" href="/images/ikona.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/images/ikona-180.png">
-<link rel="preload" href="/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/styl.css">
 ${extra}</head>`;
 
@@ -83,7 +83,8 @@ ${F.kluczFormularza ? `<input type="hidden" name="access_key" value="${e(F.klucz
 <p class="stan" role="status"></p>
 </form>`;
 
-const strona = j => `${glowa({ ...j, jezyki: true, extra: `<link rel="preload" as="image" href="/images/foto/06-960.webp" imagesrcset="/images/foto/06-480.webp 480w, /images/foto/06-960.webp 960w, /images/foto/06-1600.webp 1600w" imagesizes="(min-width: 900px) 50vw, 100vw">
+const strona = j => `${glowa({ ...j, jezyki: true, extra: `<link rel="preload" as="image" href="/images/tlo-telefon.webp" media="(max-width: 899px)">
+<link rel="preload" as="image" href="/images/tlo-2200.webp" imagesrcset="/images/tlo-1100.webp 1100w, /images/tlo-2200.webp 2200w" imagesizes="100vw" media="(min-width: 900px)">
 <script type="application/ld+json">${JSON.stringify({ ...schema, description: j.opis }).replace(/</g, '\\u003c')}</script>
 <script src="/js/strona.js" defer></script>
 ` })}
@@ -95,28 +96,28 @@ ${naglowek(j)}
 <div class="hero-tekst"><h1>${e(j.h1)}</h1><p>${e(j.lead)}</p>
 <a class="numer" href="tel:${F.telefon}"><span>${e(j.zadzwon)}</span>${F.telefonNapis}</a>
 <a class="hero-link" href="#kontakt">${e(j.hero2)}</a>
-<p class="certyfikaty">${e(j.certyfikaty)}</p></div>
-<div class="hero-foto">${img(FOTO[0], '(min-width: 900px) 50vw, 100vw', 'fetchpriority="high"')}</div>
+</div>
+<picture><source media="(max-width: 899px)" srcset="/images/tlo-telefon.webp" width="1024" height="2724"><img src="/images/tlo-2200.webp" srcset="/images/tlo-1100.webp 1100w, /images/tlo-2200.webp 2200w" sizes="100vw" width="2200" height="1024" alt="" fetchpriority="high"></picture>
 </section>
-<svg class="weze" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C240 95 420 0 720 34s480 50 720-8"/><path d="M0 58C260 10 470 92 760 56s440-40 680 10"/></svg>
 <section id="uslugi"><div class="srodek dwie"><h2>${e(j.uslugiH)}</h2>
-<dl class="uslugi">${j.uslugi.map(([a, b]) => `<div><dt>${e(a)}</dt><dd>${e(b)}</dd></div>`).join('')}</dl></div></section>
+<dl class="uslugi">${j.uslugi.map(([a, b]) => `<div><dt>${e(a)}</dt><dd>${e(b)}</dd></div>`).join('')}</dl>
+<div class="obok"><img src="/images/salon.webp" width="1200" height="800" alt="" loading="lazy"><p class="kaisai"><img src="/images/kaisai.webp" width="480" height="100" alt="KAISAI" loading="lazy"><span>${e(j.certyfikaty)}</span></p></div></div></section>
 <section id="realizacje" class="realizacje"><div class="srodek">
 <div class="wstep"><h2>${e(j.realizacjeH)}</h2><p>${e(j.realizacjeP)}</p></div>
-<div class="mozaika">${FOTO.slice(1, 6).map(f => img(f, '(min-width: 900px) 40vw, 100vw')).join('')}</div>
+<div class="mozaika">${FOTO.slice(0, 5).map(f => img(f, '(min-width: 900px) 40vw, 100vw')).join('')}</div>
 <div class="fb"><a class="guzik jasny" href="/gallery.html">${e(j.wszystkie)}</a>
 <a class="guzik jasny" href="${F.facebook}" rel="noopener">${e(j.fb)}</a>
 <button type="button" class="link" data-fb="https://www.facebook.com/plugins/page.php?href=${encodeURIComponent(F.facebook)}&amp;tabs=timeline&amp;width=500&amp;height=600&amp;small_header=true&amp;adapt_container_width=true">${e(j.fbWpisy)}</button></div>
 </div></section>
-${j.kroki ? `<section id="kroki"><div class="srodek dwie"><h2>${e(j.krokiH)}</h2><ol class="kroki">${j.kroki.map(([a, b]) => `<li><h3>${e(a)}</h3><p>${e(b)}</p></li>`).join('')}</ol></div></section>` : ''}
-${j.pytania ? `<section id="pytania"><div class="srodek dwie"><h2>${e(j.pytaniaH)}</h2><div>${j.pytania.map(([a, b]) => `<details><summary>${e(a)}</summary><p>${e(b)}</p></details>`).join('')}</div></div></section>` : ''}
+${j.kroki ? `<section id="kroki"><div class="srodek dwie"><div class="bok"><h2>${e(j.krokiH)}</h2><img src="/images/rodzina.webp" width="275" height="183" alt="" loading="lazy"></div><ol class="kroki">${j.kroki.map(([a, b]) => `<li><h3>${e(a)}</h3><p>${e(b)}</p></li>`).join('')}</ol></div></section>` : ''}
+${j.pytania ? `<section id="pytania"><div class="srodek dwie"><div class="bok"><h2>${e(j.pytaniaH)}</h2><img src="/images/jednostka.webp" width="1000" height="667" alt="" loading="lazy"></div><div>${j.pytania.map(([a, b]) => `<details><summary>${e(a)}</summary><p>${e(b)}</p></details>`).join('')}</div></div></section>` : ''}
 <section id="kontakt" class="kontakt"><div class="srodek dwie">
 <div><h2>${e(j.kontaktH)}</h2><p>${e(j.kontaktP)}</p>
 <p class="dane"><a href="tel:${F.telefon}">${F.telefonNapis}</a><a href="mailto:${F.email}">${F.email}</a></p>
 <h3>${e(j.godzinyH)}</h3>
 <table><tr><th scope="row">${e(j.pnPt)}</th><td>${F.godziny.pnPt.map(g => g.replace(/^0/, '')).join('–')}</td></tr><tr><th scope="row">${e(j.sob)}</th><td>${F.godziny.sob.map(g => g.replace(/^0/, '')).join('–')}</td></tr><tr><th scope="row">${e(j.nd)}</th><td>${e(j.zamkniete)}</td></tr></table>
 <h3>${e(j.obszarH)}</h3><p>${e(j.obszar)}</p>
-<h3>${e(j.profileH)}</h3><p class="profile"><a href="${F.google}" rel="noopener">Google</a><a href="${F.facebook}" rel="noopener">Facebook</a><a href="${F.olx}" rel="noopener">OLX</a><a href="${F.fixly}" rel="noopener">Fixly</a></p></div>
+<h3>${e(j.profileH)}</h3><p class="profile">${[['google', 'Google'], ['facebook', 'Facebook', 'fb'], ['olx', 'OLX'], ['fixly', 'Fixly']].map(([k, n, l = k]) => `<a href="${F[k]}" rel="noopener"><img src="/images/logo-${l}.webp" alt="${n}" loading="lazy"></a>`).join('')}</p></div>
 ${formularz(j)}
 </div></section>
 </main>
