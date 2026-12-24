@@ -1,4 +1,5 @@
 // Buduje strony HTML z plików w tresc/. Bez zależności: node scripts/build.mjs
+import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -6,7 +7,13 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const json = p => JSON.parse(readFileSync(resolve(ROOT, p), 'utf8'));
 const e = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const zapisz = (p, t) => { const f = join(ROOT, p); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, t); };
+// Skrót treści w adresie pliku: po zmianie przeglądarki i Cloudflare pobierają nową wersję od razu.
+const wersja = p => `${p}?v=${createHash('sha256').update(readFileSync(join(ROOT, p))).digest('hex').slice(0, 8)}`;
+const zapisz = (p, t) => {
+  const f = join(ROOT, p);
+  mkdirSync(dirname(f), { recursive: true });
+  writeFileSync(f, p.endsWith('.html') ? t.replace(/\/(?:css|js|images)\/[\w-]+\.(?:css|js|svg|png|jpg|webp)/g, wersja) : t);
+};
 
 const F = json('tresc/firma.json');
 const FOTO = json('tresc/zdjecia.json');
