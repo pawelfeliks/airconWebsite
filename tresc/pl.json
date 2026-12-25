@@ -1,11 +1,11 @@
 {
   "lang": "pl", "locale": "pl_PL", "sciezka": "/",
-  "tytul": "Klimatyzacja Częstochowa: montaż i serwis | Klimaczest",
-  "opis": "Montaż, serwis i naprawa klimatyzacji w Częstochowie i okolicy. Zobacz realizacje i umów termin: 790 556 060.",
+  "tytul": "Klimatyzacja Częstochowa i cała Polska: montaż, serwis | Klimaczest",
+  "opis": "Montaż, serwis i naprawa klimatyzacji. Siedziba w Częstochowie, pracujemy w okolicy i w całej Polsce. Umów termin: 790 556 060.",
   "przejdz": "Przejdź do treści",
   "menu": { "uslugi": "Usługi", "realizacje": "Realizacje", "pytania": "Pytania", "kontakt": "Kontakt" },
-  "h1": "Klimatyzacja w\u00a0Częstochowie",
-  "lead": "Montaż, serwis i naprawa. Dobierzemy urządzenie do mieszkania, domu albo biura, zamontujemy je i zadbamy o nie później.",
+  "h1": "Klimatyzacja: Częstochowa i\u00a0cała\u00a0Polska",
+  "lead": "Montaż, serwis i naprawa. Mamy siedzibę w Częstochowie i najczęściej pracujemy w okolicy, ale przyjedziemy w każde miejsce w kraju.",
   "zadzwon": "Zadzwoń", "napisz": "Napisz do nas", "hero2": "Opisz, czego potrzebujesz",
   "uslugiH": "Co robimy",
   "uslugi": [
@@ -24,7 +24,7 @@
   "pytaniaH": "Częste pytania",
   "pytania": [
     ["Jaka jest gwarancja?", "Na montaż dajemy 2 lata gwarancji, z możliwością przedłużenia do 3 lat. Warunkiem jest serwis co pół roku. Jeśli zamawiasz u nas urządzenie razem z montażem, gwarancja obejmuje też urządzenie, od producenta i od instalatora."],
-    ["Czy przyjedziecie poza Częstochowę?", "Tak. Na co dzień pracujemy w Częstochowie i okolicach, ale możemy przyjechać w każde miejsce w Polsce. Zadzwoń, ustalimy szczegóły."],
+    ["Czy pracujecie poza Częstochową?", "Tak, w całej Polsce. Najwięcej zleceń mamy w Częstochowie i okolicach, bo tu jest nasza siedziba. Jeśli mieszkasz dalej, zadzwoń i podaj miejscowość, a ustalimy termin i dojazd."],
     ["Od czego zależy cena montażu?", "Głównie od mocy i liczby urządzeń, długości przewodów, sposobu ich ukrycia oraz tego, czy do montażu potrzebne jest rusztowanie lub podnośnik."],
     ["Mieszkam w bloku. Czy potrzebuję zgody?", "Jeśli jednostka zewnętrzna ma wisieć na elewacji, zwykle potrzebna jest zgoda wspólnoty lub spółdzielni. Zapytaj administrację przed ustaleniem terminu montażu."],
     ["Kiedy najlepiej umówić montaż?", "Jesienią, zimą albo wczesną wiosną. Latem chętnych jest najwięcej i na termin czeka się dłużej."],
@@ -34,7 +34,7 @@
   "certyfikaty": "Mamy aktualne certyfikaty KAISAI i F-gaz.",
   "kontaktH": "Umów się z nami", "kontaktP": "Najszybciej załatwisz sprawę przez telefon. Możesz też wysłać wiadomość.",
   "godzinyH": "Godziny", "pnPt": "Poniedziałek–piątek", "sob": "Sobota", "nd": "Niedziela", "zamkniete": "nieczynne",
-  "obszarH": "Gdzie działamy", "obszar": "Częstochowa i okolice. Dalej w Polsce po uzgodnieniu.", "profileH": "Znajdziesz nas też tu",
+  "obszarH": "Gdzie działamy", "obszar": "Siedziba: Częstochowa. Najczęściej pracujemy w Częstochowie i okolicach, a zlecenia przyjmujemy z całej Polski.", "profileH": "Znajdziesz nas też tu",
   "form": { "imie": "Imię", "telefon": "Telefon", "email": "E-mail (nieobowiązkowo)", "wiadomosc": "W czym pomóc?", "wyslij": "Wyślij wiadomość",
     "info": "Dane wykorzystamy tylko do odpowiedzi.", "polityka": "Polityka prywatności",
     "temat": "Zapytanie ze strony", "wysylam": "Wysyłam…", "ok": "Wiadomość wysłana. Odezwiemy się w godzinach pracy.",

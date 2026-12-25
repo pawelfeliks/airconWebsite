@@ -31,7 +31,7 @@ const schema = {
   name: F.marka, legalName: F.nazwa, url: `${F.domena}/`, image: `${F.domena}/images/og.jpg`,
   telephone: F.telefon, email: F.email,
   address: { '@type': 'PostalAddress', addressLocality: F.miasto, addressCountry: 'PL' },
-  areaServed: { '@type': 'City', name: F.miasto },
+  areaServed: [{ '@type': 'City', name: F.miasto }, { '@type': 'Country', name: 'Polska' }],
   openingHoursSpecification: [
     { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: F.godziny.pnPt[0], closes: F.godziny.pnPt[1] },
     { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: F.godziny.sob[0], closes: F.godziny.sob[1] }
@@ -149,7 +149,7 @@ ${stopka}
 
 for (const j of J) zapisz(j.sciezka.slice(1) + 'index.html', strona(j));
 
-zapisz('gallery.html', prosta('/gallery.html', 'Realizacje: montaż klimatyzacji w Częstochowie | Klimaczest', 'Zdjęcia z montaży klimatyzacji: mieszkania, biura i większe budynki. Zobacz, jak prowadzimy przewody i ustawiamy jednostki.',
+zapisz('gallery.html', prosta('/gallery.html', 'Realizacje: montaż klimatyzacji, Częstochowa i cała Polska | Klimaczest', 'Zdjęcia z montaży klimatyzacji: mieszkania, biura i większe budynki. Zobacz, jak prowadzimy przewody i ustawiamy jednostki.',
   `<h1>Realizacje</h1><p>Zdjęcia z naszych montaży. Kliknij, żeby powiększyć.</p>
 <div class="galeria">${FOTO.map(f => `<a href="/images/foto/${f[0]}-1600.webp">${img(f, '(min-width: 900px) 30vw, 50vw')}</a>`).join('\n')}</div>
 <p class="po-galerii"><a class="guzik" href="/#kontakt">Umów się z nami</a></p>
