@@ -24,7 +24,6 @@ section { padding: clamp(3.5rem, 7vw, 6rem) 0; }
 .guzik:hover { background: var(--morski-ciemny); }
 .guzik.jasny { background: transparent; box-shadow: inset 0 0 0 2px var(--morski); color: var(--morski); }
 .guzik.jasny:hover { background: var(--morski); color: #fff; }
-.link { background: none; border: 0; padding: .75rem 0; font: inherit; color: var(--morski); text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
 
 .pasek { position: sticky; top: 0; z-index: 5; background: #fff; border-bottom: 1px solid var(--linia); }
 .pasek .srodek { display: flex; align-items: center; gap: 1.5rem; min-height: 64px; }
@@ -47,8 +46,9 @@ section { padding: clamp(3.5rem, 7vw, 6rem) 0; }
 .numer:hover { background: var(--morski-ciemny); }
 .hero-link { padding: .4rem 0; }
 
-.fb { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
-.fb iframe { border: 0; width: 100%; max-width: 500px; flex-basis: 100%; }
+.realizacje .srodek { display: grid; gap: clamp(3rem, 5vw, 4.5rem) 3.5rem; }
+.fb-okno { width: 100%; max-width: 500px; height: 640px; margin-bottom: 1.75rem; background: #fff; border-radius: 10px; overflow: hidden; }
+.fb iframe { display: block; border: 0; }
 
 #uslugi .srodek { display: grid; gap: 2rem 4rem; }
 .obok { display: grid; gap: 1.25rem; align-content: start; }
@@ -135,5 +135,13 @@ dialog button { font: inherit; font-weight: 600; min-height: 44px; padding: .5re
   .uslugi div { grid-template-columns: 11rem 1fr; }
   .mozaika { grid-template-columns: 2fr 1fr 1fr; }
   .mozaika img:first-child { grid-column: 1; grid-row: span 2; }
+}
+@media (min-width: 1100px) {
+  .realizacje .srodek { grid-template-columns: 1fr 500px; }
+  .realizacje .mozaika { grid-template-columns: 1fr 1fr; }
+  .realizacje .mozaika img:first-child { grid-column: 1 / -1; grid-row: auto; }
+  .fb { display: flex; flex-direction: column; align-items: start; }
+  .fb-okno { flex: 1; min-height: 640px; }
+  .fb h2 { font-size: 2.2rem; line-height: 1.5; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

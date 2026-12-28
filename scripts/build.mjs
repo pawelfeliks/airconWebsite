@@ -110,11 +110,12 @@ ${naglowek(j)}
 <dl class="uslugi">${j.uslugi.map(([a, b]) => `<div><dt>${e(a)}</dt><dd>${e(b)}</dd></div>`).join('')}</dl>
 <div class="obok"><img src="/images/salon.webp" width="1200" height="800" alt="" loading="lazy"><p class="kaisai"><img src="/images/kaisai.webp" width="480" height="100" alt="KAISAI" loading="lazy"><span>${e(j.certyfikaty)}</span></p></div></div></section>
 <section id="realizacje" class="realizacje"><div class="srodek">
-<div class="wstep"><h2>${e(j.realizacjeH)}</h2><p>${e(j.realizacjeP)}</p></div>
+<div><div class="wstep"><h2>${e(j.realizacjeH)}</h2><p>${e(j.realizacjeP)}</p></div>
 <div class="mozaika">${FOTO.slice(0, 5).map(f => img(f, '(min-width: 900px) 40vw, 100vw')).join('')}</div>
-<div class="fb"><a class="guzik jasny" href="/gallery.html">${e(j.wszystkie)}</a>
-<a class="guzik jasny" href="${F.facebook}" rel="noopener">${e(j.fb)}</a>
-<button type="button" class="link" data-fb="https://www.facebook.com/plugins/page.php?href=${encodeURIComponent(F.facebook)}&amp;tabs=timeline&amp;width=500&amp;height=600&amp;small_header=true&amp;adapt_container_width=true">${e(j.fbWpisy)}</button></div>
+<a class="guzik jasny" href="/gallery.html">${e(j.wszystkie)}</a></div>
+<div class="fb"><div class="wstep"><h2>${e(j.fbH)}</h2><p>${e(j.fbP)}</p></div>
+<div class="fb-okno" data-fb="https://www.facebook.com/plugins/page.php?href=${encodeURIComponent(F.facebook)}&amp;tabs=timeline&amp;small_header=true&amp;hide_cover=true&amp;adapt_container_width=true"></div>
+<a class="guzik jasny" href="${F.facebook}" rel="noopener">${e(j.fb)}</a></div>
 </div></section>
 ${j.kroki ? `<section id="kroki"><div class="srodek dwie"><div class="bok"><h2>${e(j.krokiH)}</h2><img src="/images/rodzina.webp" width="275" height="183" alt="" loading="lazy"></div><ol class="kroki">${j.kroki.map(([a, b]) => `<li><h3>${e(a)}</h3><p>${e(b)}</p></li>`).join('')}</ol></div></section>` : ''}
 ${j.pytania ? `<section id="pytania"><div class="srodek dwie"><div class="bok"><h2>${e(j.pytaniaH)}</h2><img src="/images/jednostka.webp" width="1000" height="667" alt="" loading="lazy"></div><div>${j.pytania.map(([a, b]) => `<details><summary>${e(a)}</summary><p>${e(b)}</p></details>`).join('')}</div></div></section>` : ''}
@@ -162,7 +163,7 @@ zapisz('polityka-prywatnosci.html', prosta('/polityka-prywatnosci.html', 'Polity
 <h2>Komu je przekazujemy</h2><p>Dostawcom poczty i hostingu${F.kluczFormularza ? ' oraz firmie Web3Forms, która obsługuje formularz' : ''}. Nie sprzedajemy danych.</p>
 <h2>Jak długo je trzymamy</h2><p>Tak długo, jak trwa obsługa zapytania lub zlecenia, a potem przez okres wymagany przepisami albo potrzebny do obrony przed roszczeniami.</p>
 <h2>Twoje prawa</h2><p>Możesz poprosić o dostęp do danych, ich poprawienie, usunięcie, ograniczenie przetwarzania lub przeniesienie, a także wnieść sprzeciw. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.</p>
-<h2>Cookies i Facebook</h2><p>Ta strona sama nie zapisuje plików cookies i nie używa narzędzi śledzących. Wpisy z Facebooka wczytują się dopiero po kliknięciu przycisku „Pokaż ostatnie wpisy tutaj”. Wtedy Meta może zapisać własne pliki cookies na swoich zasadach.</p></div>`));
+<h2>Cookies i Facebook</h2><p>Ta strona sama nie zapisuje plików cookies i nie używa narzędzi śledzących. Na stronie głównej pokazujemy wpisy z naszego profilu na Facebooku. Okno z wpisami dostarcza Meta Platforms Ireland Ltd. Gdy przewijasz stronę w jego pobliże, Twoja przeglądarka łączy się z Facebookiem, a Meta dostaje m.in. adres IP i może zapisać własne pliki cookies, także jeśli nie masz tam konta. Szczegóły są w <a href="https://www.facebook.com/privacy/policy/" rel="noopener">polityce prywatności Meta</a>. Pliki cookies możesz zablokować w ustawieniach przeglądarki.</p></div>`));
 
 zapisz('404.html', prosta('/404.html', 'Nie ma takiej strony | Klimaczest', 'Nie ma takiej strony.', `<h1>Nie ma takiej strony</h1><p>Adres mógł się zmienić. Zacznij od strony głównej albo zadzwoń.</p><p><a class="guzik" href="/">Strona główna</a></p>`, { indeks: false }));
 

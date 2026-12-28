@@ -30,7 +30,7 @@
     ["Kiedy najlepiej umówić montaż?", "Jesienią, zimą albo wczesną wiosną. Latem chętnych jest najwięcej i na termin czeka się dłużej."],
     ["Czy klimatyzacją można ogrzewać?", "Tak, jeśli urządzenie ma funkcję grzania. Powiedz nam o tym na początku, bo wpływa to na wybór modelu."]
   ],
-  "fb": "Nasz Facebook", "fbWpisy": "Pokaż ostatnie wpisy tutaj",
+  "fb": "Nasz Facebook", "fbH": "Aktualności z Facebooka", "fbP": "Najnowsze zdjęcia i wpisy z naszego profilu.",
   "certyfikaty": "Mamy aktualne certyfikaty KAISAI i F-gaz.",
   "kontaktH": "Umów się z nami", "kontaktP": "Najszybciej załatwisz sprawę przez telefon. Możesz też wysłać wiadomość.",
   "godzinyH": "Godziny", "pnPt": "Poniedziałek–piątek", "sob": "Sobota", "nd": "Niedziela", "zamkniete": "nieczynne",

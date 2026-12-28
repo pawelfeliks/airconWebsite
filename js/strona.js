@@ -22,12 +22,16 @@ form?.addEventListener('submit', async ev => {
   guzik.disabled = false;
 });
 
-$('[data-fb]')?.addEventListener('click', ev => {
-  const f = document.createElement('iframe');
-  f.src = ev.currentTarget.dataset.fb; f.title = 'Facebook'; f.width = 500; f.height = 600;
-  ev.currentTarget.closest('.fb').append(f);
-  ev.currentTarget.remove();
-});
+// Wpisy z Facebooka wczytują się same, gdy ktoś zbliża się do tej sekcji. Szerokość okna Facebook ustala tylko przy starcie.
+const fb = $('[data-fb]');
+if (fb) new IntersectionObserver((w, o) => {
+  if (!w[0].isIntersecting) return;
+  o.disconnect();
+  const f = document.createElement('iframe'), szer = Math.min(500, Math.max(180, Math.floor(fb.clientWidth)));
+  f.title = 'Facebook'; f.width = szer; f.height = fb.clientHeight;
+  f.src = `${fb.dataset.fb}&width=${szer}&height=${f.height}`;
+  fb.append(f);
+}, { rootMargin: '600px' }).observe(fb);
 
 const okno = $('#podglad');
 if (okno) {
