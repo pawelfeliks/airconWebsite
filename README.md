@@ -19,3 +19,5 @@ Formularz: gdy `kluczFormularza` jest pusty, otwiera program pocztowy klienta z 
 Po wpisaniu darmowego klucza z web3forms.com wiadomości przychodzą prosto na e-mail przypisany do klucza.
 
 Nowe zdjęcie: zapisz je jako `images/foto/NUMER-480.webp`, `-960.webp` i `-1600.webp`, a potem dopisz numer i opis w `tresc/zdjecia.json`.
+
+Search Console: wartość `content` z tagu HTML Google wpisz w `tresc/firma.json` jako `kodGoogle`. Metoda z plikiem HTML nie zadziała, bo adresy z `.html` są przekierowywane.

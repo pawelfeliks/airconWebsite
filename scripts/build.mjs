@@ -65,7 +65,7 @@ const glowa = ({ lang, locale, tytul, opis, sciezka, jezyki, indeks = true, typ 
 <meta name="description" content="${e(opis)}">
 ${indeks ? `<link rel="canonical" href="${F.domena}${sciezka}">` : '<meta name="robots" content="noindex">'}
 ${jezyki ? J.map(j => `<link rel="alternate" hreflang="${j.lang}" href="${F.domena}${j.sciezka}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${F.domena}/">` : ''}
-<meta property="og:type" content="${typ}">
+${F.kodGoogle && sciezka === '/' ? `<meta name="google-site-verification" content="${e(F.kodGoogle)}">\n` : ''}<meta property="og:type" content="${typ}">
 <meta property="og:site_name" content="${e(F.marka)}">
 <meta property="og:locale" content="${locale}">
 <meta property="og:title" content="${e(tytul)}">
