@@ -117,12 +117,44 @@ dialog::backdrop { background: #0a2530e0; }
 dialog img { max-height: 74vh; margin: 0 auto .75rem; }
 dialog button { font: inherit; font-weight: 600; min-height: 44px; padding: .5rem 1rem; margin: .75rem .5rem 0 0; border: 1px solid #6f929f; border-radius: 8px; background: #fff; color: var(--atrament); cursor: pointer; }
 
+.podstrona h2 { font-size: clamp(1.6rem, 2.4vw, 2.1rem); }
+.okruszki ol { display: flex; flex-wrap: wrap; gap: .25rem .5rem; margin: 0 0 1.5rem; padding: 0; list-style: none; font-size: 1rem; color: var(--szary); }
+.okruszki li + li::before { content: "/"; margin-right: .5rem; }
+.okruszki a { display: inline-block; padding: .3rem 0; }
+.gora { display: grid; gap: 2rem 4rem; margin-bottom: 1rem; }
+.gora > img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 12px; }
+.gora h1, .podstrona > h1 { font-size: clamp(2.3rem, 4.2vw, 3.6rem); }
+.gora .numer { width: fit-content; margin: 1.5rem 0 0; }
+.wstepniak { font-size: 1.3rem; line-height: 1.5; margin-bottom: 1rem; }
+.podstrona .tekst h2 { margin: 2.75rem 0 .75rem; }
+.tekst h3 { margin: 1.5rem 0 .35rem; }
+.tekst p + p { margin-top: .9rem; }
+.tekst ul, .tekst ol { max-width: 62ch; margin: .75rem 0; padding-left: 1.4rem; }
+.tekst li { margin: .5rem 0; }
+.tekst li::marker { color: var(--morski); font-weight: 650; }
+.podstrona .nad { margin: 3.5rem 0 1.25rem; }
+.pas { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: 1rem; }
+.pas img, .artykuly img { width: 100%; height: auto; object-fit: cover; aspect-ratio: 4/3; border-radius: 8px; }
+.wezwanie { display: grid; gap: 1rem; margin: 3.5rem 0; padding: clamp(1.5rem, 4vw, 3rem); border-radius: 14px; background: linear-gradient(#b9dce6, #d9edf3); }
+.wezwanie .guzik { margin: 0 .5rem .5rem 0; }
+.linki { margin: .75rem 0 0; padding: 0; list-style: none; }
+.linki a { display: inline-block; padding: .45rem 0; }
+.wiecej { margin-top: 2rem; font-weight: 650; }
+.artykuly { display: grid; gap: 2.5rem 2rem; margin: 2.5rem 0 0; padding: 0; list-style: none; }
+.artykuly h2 { font-size: 1.5rem; margin: 1rem 0 .5rem; font-weight: 400; }
+.stopka .mapa { justify-content: start; gap: 1.5rem 5rem; padding-bottom: 1.75rem; }
+.mapa h2 { font-size: 1.1rem; font-weight: 650; margin-bottom: .4rem; }
+.mapa a { display: block; }
+
 @media (min-width: 640px) {
+  .pas { grid-template-columns: repeat(4, 1fr); }
   .para { grid-template-columns: 1fr 1fr; }
   .pasek .tel { display: block; }
   .galeria { grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
 }
 @media (min-width: 900px) {
+  .gora { grid-template-columns: 1.2fr 1fr; align-items: center; }
+  .artykuly { grid-template-columns: repeat(3, 1fr); }
   .menu { display: flex; }
   .dol { display: none; }
   .dwie { grid-template-columns: 1fr 2fr; }

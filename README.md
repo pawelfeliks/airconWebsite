@@ -6,6 +6,7 @@ Statyczna strona bez bibliotek i bez płatnych usług. Treść jest oddzielona o
 | --- | --- |
 | Telefon, e-mail, godziny, linki do profili, domena, klucz formularza | `tresc/firma.json` |
 | Teksty po polsku, angielsku, niemiecku | `tresc/pl.json`, `tresc/en.json`, `tresc/de.json` |
+| Podstrony usług i poradnik (nowa strona to nowy wpis na liście) | `tresc/podstrony.json` |
 | Zdjęcia i ich opisy (pierwsze jest na górze strony) | `tresc/zdjecia.json`, pliki w `images/foto/` |
 | Wygląd | `css/styl.css` |
 

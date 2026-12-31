@@ -1,0 +1,120 @@
+[
+  {
+    "sciezka": "/montaz-klimatyzacji/", "typ": "usluga", "nazwa": "Montaż klimatyzacji", "data": "2026-12-31", "foto": "26", "galeria": ["06", "24", "17", "11"],
+    "tytul": "Montaż klimatyzacji Częstochowa i okolice | Klimaczest",
+    "opis": "Montaż klimatyzacji w mieszkaniu, domu i biurze. Dobór mocy, wycena i uruchomienie. 2 lata gwarancji na montaż. Zadzwoń: 790 556 060.",
+    "h1": "Montaż klimatyzacji w Częstochowie i okolicach",
+    "lead": "Dobieramy urządzenie, montujemy je i uruchamiamy. Najczęściej pracujemy w Częstochowie i okolicach, a zlecenia przyjmujemy z całej Polski.",
+    "sekcje": [
+      { "h": "Co montujemy", "li": ["**Klimatyzator ścienny** do sypialni, salonu albo biura. To najczęstszy wybór do jednego pomieszczenia.", "**Klimatyzator kasetonowy** w suficie podwieszanym, zwykle do biura, sklepu lub gabinetu.", "**Kilka jednostek** w jednym mieszkaniu, domu lub budynku. Ustalamy wtedy, gdzie staną jednostki zewnętrzne i którędy pójdą przewody."] },
+      { "h": "Co obejmuje montaż", "p": ["Zakres ustalamy przy wycenie, żeby przed rozpoczęciem prac było jasne, co jest w cenie. Typowy montaż wygląda tak:"], "ol": ["Wybieramy miejsce na jednostkę wewnętrzną i zewnętrzną.", "Prowadzimy przewody w maskownicy albo w suficie podwieszanym.", "Odprowadzamy skropliny.", "Opróżniamy instalację pompą próżniową i sprawdzamy szczelność.", "Uruchamiamy urządzenie i pokazujemy, jak z niego korzystać."] },
+      { "h": "Jaką moc wybrać", "p": ["Na początek można przyjąć około 1 kW mocy chłodniczej na 10 m² pokoju o zwykłej wysokości. To tylko punkt wyjścia. Więcej mocy potrzebuje poddasze, pokój z dużymi oknami od południa albo pomieszczenie, w którym pracuje dużo osób i sprzętu.", "Za słabe urządzenie nie schłodzi pokoju w upał, a za mocne będzie się często włączać i wyłączać. Dlatego przy wycenie pytamy o metraż, piętro i okna."] },
+      { "h": "Gwarancja", "p": ["Na montaż dajemy 2 lata gwarancji, z możliwością przedłużenia do 3 lat. Warunkiem jest [serwis co pół roku](/serwis-klimatyzacji/). Jeśli zamawiasz urządzenie razem z montażem, gwarancja obejmuje też urządzenie, od producenta i od instalatora."] },
+      { "h": "Kto może montować klimatyzację", "p": ["Klimatyzatory typu split zawierają fluorowane gazy cieplarniane, czyli F-gazy. Montażem i serwisem mogą się zajmować tylko osoby i firmy z odpowiednim certyfikatem. Mamy aktualne certyfikaty F-gaz i KAISAI."] }
+    ],
+    "pytania": [
+      ["Co przygotować przed rozmową?", "Metraż pomieszczenia, piętro, informację, czy to mieszkanie, dom czy firma, oraz zdjęcie ściany, na której ma wisieć klimatyzator, i miejsca na jednostkę zewnętrzną."],
+      ["Ile kosztuje montaż?", "Każdy montaż wyceniamy osobno, bo liczy się moc urządzenia, długość przewodów i dostęp do elewacji. Wszystko opisujemy w poradniku [Od czego zależy cena montażu klimatyzacji](/poradnik/cena-montazu-klimatyzacji/)."],
+      ["Mieszkam w bloku. Od czego zacząć?", "Od zgody wspólnoty lub spółdzielni. Jak ją uzyskać, piszemy w poradniku [Klimatyzacja w bloku](/poradnik/klimatyzacja-w-bloku/)."]
+    ]
+  },
+  {
+    "sciezka": "/serwis-klimatyzacji/", "typ": "usluga", "nazwa": "Serwis klimatyzacji", "data": "2026-12-31", "foto": "05", "galeria": ["22", "14", "21", "07"],
+    "tytul": "Serwis i czyszczenie klimatyzacji Częstochowa | Klimaczest",
+    "opis": "Przegląd, czyszczenie i kontrola szczelności klimatyzacji w Częstochowie i okolicach. Serwis co pół roku pozwala zachować gwarancję. Tel. 790 556 060.",
+    "h1": "Serwis i czyszczenie klimatyzacji w Częstochowie",
+    "lead": "Czyścimy klimatyzatory, sprawdzamy szczelność i działanie całej instalacji. Pracujemy w Częstochowie, okolicach i w całej Polsce.",
+    "sekcje": [
+      { "h": "Co robimy podczas serwisu", "li": ["Czyścimy filtry i wnętrze jednostki, z której leci powietrze do pokoju.", "Sprawdzamy, czy skropliny swobodnie odpływają.", "Oglądamy i czyścimy jednostkę zewnętrzną.", "Kontrolujemy szczelność instalacji.", "Uruchamiamy urządzenie i sprawdzamy, czy dobrze chłodzi lub grzeje."] },
+      { "h": "Jak często robić przegląd", "p": ["Zalecamy serwis co pół roku. To także warunek zachowania gwarancji na nasz montaż. Najwygodniejsze terminy to wiosna, przed pierwszymi upałami, i jesień, po sezonie chłodzenia albo przed sezonem grzewczym.", "Częściej warto zaglądać do urządzeń, które pracują przez cały dzień, na przykład w biurze, sklepie albo w pomieszczeniu z dużą ilością kurzu."] },
+      { "h": "Po czym poznać, że czas na serwis", "li": ["Z klimatyzatora czuć stęchlizną.", "Powietrze leci słabiej niż dawniej.", "Pokój chłodzi się wyraźnie dłużej.", "Z jednostki wewnętrznej kapie woda.", "Urządzenie pracuje głośniej."] , "po": "Jeśli klimatyzator przestał działać albo pokazuje błąd, zajrzyj na stronę [naprawa klimatyzacji](/naprawa-klimatyzacji/)." },
+      { "h": "Co możesz robić samodzielnie", "p": ["Między przeglądami wystarczy regularnie czyścić filtry siatkowe pod przednią klapą. Wyłącz urządzenie, wyjmij filtry, opłucz je letnią wodą i włóż z powrotem dopiero po wyschnięciu. Dokładny sposób i częstotliwość podaje instrukcja Twojego modelu.", "Nie rozkręcaj jednostki i nie odłączaj przewodów z czynnikiem chłodniczym. Takie prace może wykonać tylko osoba z certyfikatem F-gaz."] }
+    ],
+    "pytania": [
+      ["Co podać, zamawiając serwis?", "Markę i model urządzenia, liczbę jednostek, miejscowość oraz datę ostatniego przeglądu, jeśli ją pamiętasz. Model znajdziesz na naklejce na obudowie."],
+      ["Czy serwis jest potrzebny, jeśli używam klimatyzacji tylko latem?", "Tak. Kurz i wilgoć zostają w urządzeniu także wtedy, gdy nie pracuje. Przegląd co pół roku jest też warunkiem gwarancji na nasz montaż."]
+    ]
+  },
+  {
+    "sciezka": "/naprawa-klimatyzacji/", "typ": "usluga", "nazwa": "Naprawa klimatyzacji", "data": "2026-12-31", "foto": "22", "galeria": ["05", "13", "04", "27"],
+    "tytul": "Naprawa klimatyzacji Częstochowa: nie chłodzi, cieknie | Klimaczest",
+    "opis": "Klimatyzacja nie chłodzi, cieknie albo hałasuje? Sprawdź, co możesz zrobić od razu, i zadzwoń: 790 556 060. Częstochowa, okolice i cała Polska.",
+    "h1": "Naprawa klimatyzacji w Częstochowie i okolicach",
+    "lead": "Klimatyzacja nie chłodzi, cieknie albo hałasuje? Najpierw sprawdź kilka prostych rzeczy. Jeśli to nie pomoże, zadzwoń i opisz objawy.",
+    "sekcje": [
+      { "h": "Klimatyzacja nie chłodzi", "li": ["Sprawdź na pilocie, czy włączone jest chłodzenie, a ustawiona temperatura jest niższa niż w pokoju.", "Wyczyść filtry pod przednią klapą.", "Zobacz, czy nic nie zasłania jednostki zewnętrznej.", "Zamknij okna i drzwi, przez które wpada ciepłe powietrze."], "po": "Jeśli to nie pomogło, przyczyną może być na przykład ubytek czynnika chłodniczego, zabrudzony wymiennik albo usterka elektryczna. To trzeba sprawdzić na miejscu." },
+      { "h": "Z jednostki wewnętrznej kapie woda", "p": ["Wyłącz urządzenie i podstaw naczynie. Najczęściej winny jest zatkany odpływ skroplin albo bardzo brudny filtr. Nie zostawiaj tego na później, bo woda może zniszczyć ścianę i meble."] },
+      { "h": "Klimatyzator hałasuje", "p": ["Cichy szum i krótkie trzaski obudowy przy zmianie temperatury są normalne. Stukanie, tarcie albo głośne buczenie już nie. Wyłącz urządzenie i nagraj dźwięk telefonem, bo takie nagranie ułatwia rozpoznanie usterki."] },
+      { "h": "Urządzenie się nie włącza albo pokazuje błąd", "p": ["Sprawdź bezpiecznik i baterie w pilocie. Jeśli na wyświetlaczu jest kod błędu, zapisz go lub zrób zdjęcie. Gdy bezpiecznik wyłącza się ponownie, nie włączaj go kolejny raz i zadzwoń."] },
+      { "h": "Zimą z jednostki zewnętrznej leci para", "p": ["Podczas grzania jednostka zewnętrzna co jakiś czas się odszrania. Widać wtedy parę i kapie woda. To zwykle normalna praca, a nie awaria."] }
+    ],
+    "pytania": [
+      ["Co podać w zgłoszeniu?", "Markę i model z naklejki na obudowie, kod błędu, opis objawów i miejscowość. Zdjęcie lub krótki film bardzo pomaga."],
+      ["Czy mogę samodzielnie uzupełnić czynnik chłodniczy?", "Nie. Wymaga to certyfikatu F-gaz i odpowiednich narzędzi. Poza tym czynnik sam się nie zużywa. Jeśli go brakuje, trzeba najpierw znaleźć nieszczelność."],
+      ["Jak uniknąć kolejnych awarii?", "Regularnie czyść filtry i rób [serwis co pół roku](/serwis-klimatyzacji/)."]
+    ]
+  },
+  {
+    "sciezka": "/klimatyzacja-dla-firm/", "typ": "usluga", "nazwa": "Klimatyzacja dla firm", "data": "2026-12-31", "foto": "28", "galeria": ["29", "09", "16", "23"],
+    "tytul": "Klimatyzacja do biura, sklepu i firmy, Częstochowa | Klimaczest",
+    "opis": "Klimatyzacja do biura, sklepu, gabinetu i większego budynku. Klimatyzatory kasetonowe i ścienne, montaż i serwis. Zadzwoń: 790 556 060.",
+    "h1": "Klimatyzacja do biura, sklepu i większego budynku",
+    "lead": "Montujemy i serwisujemy klimatyzację w firmach: w Częstochowie, w okolicy i w całej Polsce.",
+    "sekcje": [
+      { "h": "Kasetonowa czy ścienna", "p": ["**Klimatyzator kasetonowy** chowa się w suficie podwieszanym i nawiewa powietrze na kilka stron. Pasuje do biur, sklepów i poczekalni, bo nie zajmuje ściany.", "**Klimatyzator ścienny** sprawdza się w mniejszych pokojach i tam, gdzie nie ma sufitu podwieszanego. Montaż jest zwykle prostszy."] },
+      { "h": "Praca na wysokości", "p": ["Jednostki zewnętrzne montujemy też na elewacjach większych budynków, z rusztowania albo z podnośnika. Sposób dojścia do ściany ustalamy przed wyceną, bo wpływa na koszt i czas prac."] },
+      { "h": "Co ustalić przed wyceną", "li": ["Liczbę i metraż pomieszczeń oraz to, ile osób zwykle w nich przebywa.", "Sprzęt, który grzeje: komputery, lodówki, piece, serwery.", "Godziny, w których można pracować.", "Zgodę właściciela budynku na jednostki zewnętrzne i przewody.", "Dane do faktury."] },
+      { "h": "Serwis w firmie", "p": ["Klimatyzacja w firmie pracuje często przez cały dzień, dlatego warto z góry zaplanować [przeglądy co pół roku](/serwis-klimatyzacji/). To także warunek gwarancji na nasz montaż."] }
+    ],
+    "pytania": [
+      ["Czy trzeba mieć sufit podwieszany?", "Tylko do klimatyzatora kasetonowego. W innych pomieszczeniach można zamontować klimatyzator ścienny, a przewody poprowadzić w maskownicy."],
+      ["Czy pracujecie poza Częstochową?", "Tak, w całej Polsce. Zadzwoń i podaj miejscowość oraz zakres prac, a ustalimy termin i dojazd."]
+    ]
+  },
+  {
+    "sciezka": "/poradnik/klimatyzacja-w-bloku/", "typ": "poradnik", "nazwa": "Klimatyzacja w bloku: zgoda i formalności", "data": "2026-12-31", "foto": "17",
+    "tytul": "Klimatyzacja w bloku: zgoda wspólnoty i formalności | Klimaczest",
+    "opis": "Kiedy potrzebna jest zgoda wspólnoty lub spółdzielni na klimatyzację, co napisać we wniosku i kiedy trzeba zgłosić montaż w urzędzie.",
+    "h1": "Klimatyzacja w bloku: zgoda i formalności",
+    "lead": "W skrócie: jednostka zewnętrzna na elewacji wymaga zgody wspólnoty lub spółdzielni. Najlepiej uzyskać ją na piśmie, zanim zamówisz montaż.",
+    "sekcje": [
+      { "h": "Dlaczego zgoda jest potrzebna", "p": ["Ściany zewnętrzne i dach należą do wszystkich właścicieli, a nie do jednego mieszkania. Podobnie jest zwykle z konstrukcją balkonu i balustradą. Jeśli urządzenie ma na nich wisieć albo przewody mają przejść przez taką ścianę, decyduje wspólnota lub spółdzielnia."] },
+      { "h": "A jeśli jednostka stanie na podłodze balkonu?", "p": ["Wtedy bywa prościej, ale nie zakładaj, że zgoda jest zbędna. Regulamin budynku może to określać osobno, a przewody i tak zwykle przechodzą przez ścianę zewnętrzną. Zapytaj administrację."] },
+      { "h": "Co napisać we wniosku", "li": ["Adres i numer mieszkania.", "Miejsce jednostki zewnętrznej, najlepiej zaznaczone na zdjęciu.", "Model, wymiary i poziom hałasu z karty urządzenia.", "Sposób odprowadzenia skroplin, żeby woda nie kapała na sąsiadów.", "Informację, kto wykona montaż i że ma certyfikat F-gaz."] },
+      { "h": "Czy trzeba to zgłosić w urzędzie", "p": ["Zgodnie z Prawem budowlanym urządzenie o wysokości do 3 metrów nie wymaga pozwolenia ani zgłoszenia. Chodzi o wysokość samego urządzenia, a nie piętro. Typowy klimatyzator domowy mieści się w tym limicie.", "Inaczej jest w zabytkach. Jeśli budynek jest wpisany do rejestru zabytków, potrzebne jest pozwolenie konserwatora."] },
+      { "h": "Co grozi za montaż bez zgody", "p": ["Wspólnota może żądać demontażu i przywrócenia elewacji do poprzedniego stanu. Zapłacisz wtedy dwa razy, dlatego lepiej poczekać na decyzję."] }
+    ],
+    "zrodla": [["Prawo.pl: formalności przy montażu klimatyzacji", "https://www.prawo.pl/biznes/jakie-formalnosci-przy-montazu-klimatyzacji,528227.html"], ["Bezprawnik: klimatyzacja a zgoda wspólnoty", "https://bezprawnik.pl/czy-moge-zamontowac-klimatyzacje-bez-zgody-wspolnoty/"]],
+    "uwaga": "To ogólne informacje, a nie porada prawna. Zasady w Twoim budynku potwierdź w administracji.",
+    "dalej": "/montaz-klimatyzacji/"
+  },
+  {
+    "sciezka": "/poradnik/cena-montazu-klimatyzacji/", "typ": "poradnik", "nazwa": "Od czego zależy cena montażu klimatyzacji", "data": "2026-12-31", "foto": "11",
+    "tytul": "Od czego zależy cena montażu klimatyzacji? | Klimaczest",
+    "opis": "Co podnosi, a co obniża koszt montażu klimatyzacji i jak porównać oferty, żeby nie dopłacać na końcu. Lista pytań do instalatora.",
+    "h1": "Od czego zależy cena montażu klimatyzacji",
+    "lead": "Dwa podobne pokoje mogą mieć różną cenę montażu. Oto, co ma na nią wpływ i o co zapytać, zanim wybierzesz ofertę.",
+    "sekcje": [
+      { "h": "Co najbardziej wpływa na cenę", "li": ["**Urządzenie.** Liczy się moc, marka i liczba jednostek.", "**Długość przewodów.** Im dalej od siebie stoją jednostki, tym więcej materiału i pracy.", "**Sposób ukrycia przewodów.** Maskownica na ścianie jest prostsza niż prowadzenie w ścianie lub suficie.", "**Dostęp do elewacji.** Montaż z balkonu jest prostszy niż z rusztowania lub podnośnika.", "**Zasilanie.** Czasem trzeba doprowadzić osobny przewód elektryczny.", "**Odpływ skroplin.** Jeśli woda nie może spłynąć sama, potrzebna jest pompka."] },
+      { "h": "Jak obniżyć koszt", "li": ["Umów montaż poza sezonem, jesienią, zimą albo wczesną wiosną. Łatwiej wtedy o dogodny termin.", "Zaplanuj klimatyzację przed remontem. Przewody można wtedy ukryć bez późniejszych poprawek.", "Wybierz miejsce blisko jednostki zewnętrznej, jeśli układ pokoju na to pozwala.", "Zamów wszystkie pokoje naraz, jeśli i tak planujesz kolejne."] },
+      { "h": "O co zapytać przed podpisaniem oferty", "ol": ["Czy cena obejmuje urządzenie, materiały i uruchomienie?", "Ile metrów przewodów jest w cenie i ile kosztuje każdy następny metr?", "Czy w cenie jest rusztowanie lub podnośnik, jeśli będzie potrzebny?", "Jaka jest gwarancja na montaż, a jaka na urządzenie?", "Czy instalator ma certyfikat F-gaz?"] },
+      { "h": "Jak wyceniamy my", "p": ["Nie podajemy jednej ceny dla wszystkich, bo byłaby nieprawdziwa. Zadzwoń albo napisz, podaj metraż i piętro, a najlepiej wyślij też zdjęcia. Na tej podstawie dobierzemy urządzenie i ustalimy szczegóły."] }
+    ],
+    "dalej": "/montaz-klimatyzacji/"
+  },
+  {
+    "sciezka": "/poradnik/ogrzewanie-klimatyzacja/", "typ": "poradnik", "nazwa": "Ogrzewanie klimatyzacją: kiedy ma sens", "data": "2026-12-31", "foto": "04",
+    "tytul": "Ogrzewanie klimatyzacją: kiedy ma sens? | Klimaczest",
+    "opis": "Jak grzeje klimatyzator, kiedy to się opłaca, co dzieje się w mróz i na co zwrócić uwagę przy wyborze modelu do ogrzewania.",
+    "h1": "Ogrzewanie klimatyzacją: kiedy ma sens",
+    "lead": "Wiele klimatyzatorów potrafi też grzać. Najlepiej sprawdza się to jesienią i wiosną oraz w pokoju, który trzeba szybko dogrzać.",
+    "sekcje": [
+      { "h": "Jak to działa", "p": ["Klimatyzator z funkcją grzania działa jak pompa ciepła powietrze-powietrze. Nie wytwarza ciepła grzałką, tylko przenosi je z zewnątrz do pokoju. Dlatego oddaje więcej ciepła, niż pobiera prądu. Zwykły grzejnik elektryczny oddaje go tyle samo, ile pobiera."] },
+      { "h": "Kiedy warto", "li": ["Jesienią i wiosną, zanim włączysz główne ogrzewanie.", "W pokoju, który jest chłodniejszy niż reszta mieszkania.", "W biurze, domku letniskowym lub warsztacie, gdzie grzejesz tylko czasami.", "Gdy dziś dogrzewasz się grzejnikiem elektrycznym."] },
+      { "h": "Co się dzieje w mróz", "p": ["Im zimniej na dworze, tym mniejsza moc grzania i większe zużycie prądu. Każdy model ma w karcie podaną najniższą temperaturę, przy której może pracować. Co jakiś czas urządzenie przerywa grzanie, żeby odszronić jednostkę zewnętrzną. To normalne.", "Jeśli klimatyzacja ma być jedynym źródłem ciepła, trzeba to dokładnie policzyć dla konkretnego budynku. W wielu domach lepiej traktować ją jako uzupełnienie."] },
+      { "h": "Na co patrzeć przy wyborze", "li": ["**SCOP**, czyli sezonowa wydajność grzania. Im wyższa, tym mniejsze rachunki.", "Moc grzania podana dla ujemnych temperatur, a nie tylko dla +7°C.", "Najniższa temperatura pracy na zewnątrz.", "Podgrzewanie tacy skroplin, jeśli chcesz grzać także w mróz."] },
+      { "h": "Pamiętaj o serwisie", "p": ["Urządzenie, które chłodzi latem i grzeje zimą, pracuje prawie cały rok. [Przegląd co pół roku](/serwis-klimatyzacji/), wiosną i jesienią, dobrze pasuje do takiego rytmu."] }
+    ],
+    "dalej": "/montaz-klimatyzacji/"
+  }
+]

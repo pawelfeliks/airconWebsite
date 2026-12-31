@@ -9,9 +9,10 @@
   "zadzwon": "Zadzwoń", "napisz": "Napisz do nas", "hero2": "Opisz, czego potrzebujesz",
   "uslugiH": "Co robimy",
   "uslugi": [
-    ["Montaż", "Klimatyzatory ścienne i kasetonowe, od jednego pokoju po kilka pomieszczeń. Przewody prowadzimy w maskownicach albo w suficie podwieszanym."],
-    ["Serwis", "Przegląd, czyszczenie i sprawdzenie szczelności. Serwis co pół roku pozwala zachować gwarancję."],
-    ["Naprawa", "Klimatyzacja nie chłodzi, cieknie albo hałasuje? Opisz objawy i podaj model, będzie szybciej."],
+    ["Montaż", "Klimatyzatory ścienne i kasetonowe, od jednego pokoju po kilka pomieszczeń. Przewody prowadzimy w maskownicach albo w suficie podwieszanym.", "/montaz-klimatyzacji/"],
+    ["Serwis", "Przegląd, czyszczenie i sprawdzenie szczelności. Serwis co pół roku pozwala zachować gwarancję.", "/serwis-klimatyzacji/"],
+    ["Naprawa", "Klimatyzacja nie chłodzi, cieknie albo hałasuje? Opisz objawy i podaj model, będzie szybciej.", "/naprawa-klimatyzacji/"],
+    ["Dla firm", "Klimatyzacja do biura, sklepu, gabinetu i większego budynku. Pracujemy też z rusztowania i podnośnika.", "/klimatyzacja-dla-firm/"],
     ["Hydraulika", "Zajmujemy się też pracami hydraulicznymi. Zadzwoń i powiedz, co się dzieje."]
   ],
   "realizacjeH": "Nasze realizacje", "realizacjeP": "To zdjęcia z naszych montaży.", "wszystkie": "Zobacz wszystkie zdjęcia",
@@ -21,7 +22,7 @@
     ["Dostajesz wycenę", "Dobieramy urządzenie i ustalamy, którędy pójdą przewody."],
     ["Montujemy i uruchamiamy", "Sprawdzamy instalację i pokazujemy, jak korzystać z klimatyzacji."]
   ],
-  "pytaniaH": "Częste pytania",
+  "pytaniaH": "Częste pytania", "poradnikP": "Dłuższe odpowiedzi znajdziesz w poradniku:",
   "pytania": [
     ["Jaka jest gwarancja?", "Na montaż dajemy 2 lata gwarancji, z możliwością przedłużenia do 3 lat. Warunkiem jest serwis co pół roku. Jeśli zamawiasz u nas urządzenie razem z montażem, gwarancja obejmuje też urządzenie, od producenta i od instalatora."],
     ["Czy pracujecie poza Częstochową?", "Tak, w całej Polsce. Najwięcej zleceń mamy w Częstochowie i okolicach, bo tu jest nasza siedziba. Jeśli mieszkasz dalej, zadzwoń i podaj miejscowość, a ustalimy termin i dojazd."],
